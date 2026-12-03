@@ -1,7 +1,7 @@
 # Projeto 3 – Classificação de Cenas Aéreas com Redes Neurais (NWPU-RESISC45)
 
 Disciplina de Ciência de Dados – Unidade III (Redes neurais e Deep Learning).
-**Equipe:** _(Derek e Kaue Sombra)_ · **Repositório:** _(link do GitHub)_
+**Equipe:** _(Derek e Kaue Sombra)_ · **Repositório:** _([link do GitHub](https://github.com/kauesombra/Projeto3_Ciencias_de_Dados.git))_
 
 Compara duas MLPs, duas CNNs (128×128) e o efeito da resolução (CNNs em 256×256) em
 10 classes do NWPU-RESISC45, com pesos novos (sem pré-treinamento).
