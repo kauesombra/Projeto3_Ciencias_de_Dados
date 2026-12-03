@@ -28,6 +28,7 @@ def fig_contagens(part):
                            aggfunc="count").reindex(C.CLASSES)[["treino", "validacao", "teste"]]
     ax = tab.plot(kind="bar", stacked=True, figsize=(9, 4), color=["#2f6b8a", "#7fb3c8", "#c9dfe8"])
     ax.set_ylabel("Imagens"); ax.set_xlabel(""); ax.set_title("Imagens por classe e partição")
+    ax.legend(title="Partição", loc="upper left", bbox_to_anchor=(1.01, 1))
     plt.xticks(rotation=40, ha="right"); plt.figtext(0.01, 0.005, FONTE, fontsize=7)
     plt.tight_layout(); plt.savefig(C.DIR_FIGURAS / "eda_contagens.png", dpi=150); plt.close()
 

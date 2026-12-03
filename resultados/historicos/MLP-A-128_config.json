@@ -1,0 +1,31 @@
+{
+  "nome": "MLP-A-128",
+  "arquitetura": "mlp_a",
+  "resolucao": 128,
+  "parametros": 12585738,
+  "otimizador": "Adam",
+  "taxa_aprendizagem": 0.001,
+  "lote": 32,
+  "max_epocas": 40,
+  "paciencia": 8,
+  "metrica_selecao": "val_f1_macro",
+  "semente": 42,
+  "perda": "sparse_categorical_crossentropy",
+  "augmentation": "RandomFlip(h+v), RandomRotation(0.25) - só treino",
+  "normalizacao": "pixels/255, depois (x-media)/desvio com estatísticas do treino",
+  "hardware": {
+    "gpu": [
+      "/physical_device:GPU:0"
+    ],
+    "cpu": "x86_64",
+    "so": "Linux-6.6.159+-x86_64-with-glibc2.39"
+  },
+  "versoes": {
+    "python": "3.13.16",
+    "tensorflow": "2.21.0",
+    "keras": "3.13.2",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3"
+  },
+  "metodo_tempo": "time.perf_counter; épocas = treino + validação (loss/acc), exclui o F1 extra; total = fit() inteiro; exclui download e preparação prévia"
+}

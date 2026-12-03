@@ -1,0 +1,7 @@
+nome,arquitetura,resolucao,parametros,tamanho_modelo_mb,epocas_executadas,epoca_checkpoint,val_f1_macro,val_acuracia_no_checkpoint,tempo_total_s,tempo_medio_epoca_s,lote,hardware
+MLP-A-128,mlp_a,128,12585738,151.07,21,13,0.5084,0.5476,74.6,3.1,32,['/physical_device:GPU:0']
+MLP-B-128,mlp_b,128,25331850,304.03,40,33,0.4093,0.4419,203.1,4.3,32,['/physical_device:GPU:0']
+CNN-A-128,cnn_a,128,95210,1.22,40,40,0.8791,0.88,289.4,6.8,32,['/physical_device:GPU:0']
+CNN-B-128,cnn_b,128,1177706,14.26,30,22,0.8807,0.88,502.4,15.9,32,['/physical_device:GPU:0']
+CNN-A-256,cnn_a,256,95210,1.22,40,40,0.8676,0.8686,1043.5,24.9,32,['/physical_device:GPU:0']
+CNN-B-256,cnn_b,256,1177706,14.26,33,25,0.8774,0.8771,2159.3,62.3,32,['/physical_device:GPU:0']

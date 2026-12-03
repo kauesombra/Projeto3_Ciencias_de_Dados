@@ -1,0 +1,7 @@
+modelo,arquivo,classe_real,classe_prevista,confianca
+CNN-B-128,dados/raw/NWPU-RESISC45/desert/desert_657.jpg,desert,airport,0.99531233
+CNN-B-128,dados/raw/NWPU-RESISC45/airport/airport_581.jpg,airport,storage_tank,0.99324375
+CNN-B-128,dados/raw/NWPU-RESISC45/dense_residential/dense_residential_164.jpg,dense_residential,harbor,0.9818211
+CNN-B-128,dados/raw/NWPU-RESISC45/desert/desert_316.jpg,desert,airport,0.9808741
+CNN-B-128,dados/raw/NWPU-RESISC45/storage_tank/storage_tank_057.jpg,storage_tank,airport,0.96331304
+CNN-B-128,dados/raw/NWPU-RESISC45/river/river_083.jpg,river,airport,0.96315455
