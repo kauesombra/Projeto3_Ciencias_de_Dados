@@ -1,7 +1,7 @@
 # Projeto 3 – Classificação de Cenas Aéreas com Redes Neurais (NWPU-RESISC45)
 
 Disciplina de Ciência de Dados – Unidade III (Redes neurais e Deep Learning).
-**Equipe:** _(nomes dos integrantes)_ · **Repositório:** _(link do GitHub)_
+**Equipe:** Kauê Sombra e Derek · **Repositório:** https://github.com/kauesombra/Projeto3_Ciencias_de_Dados
 
 Compara duas MLPs, duas CNNs (128×128) e o efeito da resolução (CNNs em 256×256) em
 10 classes do NWPU-RESISC45, com pesos novos (sem pré-treinamento).
@@ -77,7 +77,7 @@ Hardware dos treinos: NVIDIA Tesla T4 (Google Colab).
 
 ## Modelos salvos
 Os checkpoints (`modelos/<NOME>.keras`) não vão ao Git: MLP-A (151 MB) e MLP-B (304 MB) excedem o limite de 100 MB
-do GitHub. Download: _(colocar aqui o link do armazenamento externo)_. Depois de baixar, coloque os seis arquivos em
+do GitHub. Download: https://drive.google.com/drive/folders/1trhXGaPElzxl8y1ChhuUXrGIgaG_xsOJ (pasta com os seis arquivos `.keras`). Depois de baixar, coloque os seis arquivos em
 `modelos/` e rode o passo 6 ou 7 acima para avaliar sem treinar novamente.
 
 ## Protocolo (resumo)
