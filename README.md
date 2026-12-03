@@ -61,7 +61,7 @@ Detalhes por época em `resultados/historicos/`, métricas por classe em `result
 
 ## Modelos salvos
 Os checkpoints (`modelos/<NOME>.keras`) não vão ao Git: MLP-A (151 MB) e MLP-B (304 MB) excedem o limite de 100 MB
-do GitHub. Download: _([colocar aqui o link do armazenamento externo](https://drive.google.com/drive/folders/1trhXGaPElzxl8y1ChhuUXrGIgaG_xsOJ?usp=drive_link))_. Depois de baixar, coloque os seis arquivos em
+do GitHub. Download: _([ link do armazenamento externo](https://drive.google.com/drive/folders/1trhXGaPElzxl8y1ChhuUXrGIgaG_xsOJ?usp=drive_link))_. Depois de baixar, coloque os seis arquivos em
 `modelos/` e rode o passo 6 ou 7 acima para avaliar sem treinar novamente.
 
 ## Protocolo (resumo)
