@@ -1,0 +1,7 @@
+modelo,arquivo,classe_real,classe_prevista,confianca
+CNN-B-128,dados/raw/NWPU-RESISC45/river/river_530.jpg,river,forest,0.99767214
+CNN-B-128,dados/raw/NWPU-RESISC45/mountain/mountain_516.jpg,mountain,forest,0.97319996
+CNN-B-128,dados/raw/NWPU-RESISC45/river/river_599.jpg,river,forest,0.97025603
+CNN-B-128,dados/raw/NWPU-RESISC45/circular_farmland/circular_farmland_030.jpg,circular_farmland,airport,0.96973884
+CNN-B-128,dados/raw/NWPU-RESISC45/dense_residential/dense_residential_073.jpg,dense_residential,harbor,0.9673878
+CNN-B-128,dados/raw/NWPU-RESISC45/mountain/mountain_619.jpg,mountain,forest,0.9647193
