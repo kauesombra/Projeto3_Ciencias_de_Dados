@@ -1,7 +1,7 @@
 # Projeto 3 – Classificação de Cenas Aéreas com Redes Neurais (NWPU-RESISC45)
 
 Disciplina de Ciência de Dados – Unidade III (Redes neurais e Deep Learning).
-**Equipe:** _(Derek e Kaue Sombra)_ · **Repositório:** _([link do GitHub](https://github.com/kauesombra/Projeto3_Ciencias_de_Dados.git))_
+**Equipe:** _(nomes dos integrantes)_ · **Repositório:** _(link do GitHub)_
 
 Compara duas MLPs, duas CNNs (128×128) e o efeito da resolução (CNNs em 256×256) em
 10 classes do NWPU-RESISC45, com pesos novos (sem pré-treinamento).
@@ -39,6 +39,7 @@ Os originais não são alterados nem versionados no Git.
 | 5 | `python -m src.paineis_curvas` | Painéis de curvas dos seis treinos |
 | 6 | `python -m src.avaliar --particao validacao` | Recalcula as métricas dos seis modelos salvos na validação (sem retreinar) |
 | 7 | `python -m src.avaliar --particao teste --confirmo-avaliacao-final` | **Avaliação final no teste, uma única vez**, depois de fechar todas as escolhas |
+| 8 | `python -m src.comparacoes` | Comparações pareadas e intervalos de confiança no teste (usa só as previsões salvas) |
 
 Nomes dos seis treinos: `MLP-A-128, MLP-B-128, CNN-A-128, CNN-B-128, CNN-A-256, CNN-B-256`.
 Os notebooks em `notebooks/` executam as mesmas etapas com comentários.
@@ -57,11 +58,26 @@ Os notebooks em `notebooks/` executam as mesmas etapas com comentários.
 | CNN-B-256 | 1.177.706 | 0,877 | 0,877 | 33 / 25 | 2.159,3 |
 
 Detalhes por época em `resultados/historicos/`, métricas por classe em `resultados/metricas_val_*.csv` e
-`resultados/avaliacao_validacao/`, e figuras em `resultados/figuras/`. Resultado do teste: ainda não avaliado.
+`resultados/avaliacao_validacao/`, e figuras em `resultados/figuras/`.
+
+## Resultados no teste (avaliação única, 1.050 imagens, após fechar todas as escolhas)
+| Treino | F1 macro (teste) | IC 95% (bootstrap) | Acurácia (teste) | Tempo mediano/época (s) |
+|---|---|---|---|---|
+| MLP-A-128 | 0,463 | 0,435 – 0,487 | 0,509 | 2,1 |
+| MLP-B-128 | 0,398 | 0,370 – 0,424 | 0,426 | 3,7 |
+| CNN-A-128 | 0,870 | 0,849 – 0,888 | 0,871 | 6,4 |
+| CNN-B-128 | 0,888 | 0,869 – 0,906 | 0,889 | 15,4 |
+| CNN-A-256 | 0,855 | 0,833 – 0,874 | 0,856 | 24,7 |
+| CNN-B-256 | 0,893 | 0,873 – 0,911 | 0,893 | 60,1 |
+
+Arquivos em `resultados/avaliacao_teste/` (previsões, métricas por classe, matrizes, erros, comparações pareadas)
+e `resultados/previsoes_teste.csv`. Comparações pareadas: `python -m src.comparacoes` (McNemar e bootstrap;
+são 7 comparações sem correção para múltiplos testes e cada modelo foi treinado uma única vez).
+Hardware dos treinos: NVIDIA Tesla T4 (Google Colab).
 
 ## Modelos salvos
 Os checkpoints (`modelos/<NOME>.keras`) não vão ao Git: MLP-A (151 MB) e MLP-B (304 MB) excedem o limite de 100 MB
-do GitHub. Download: _([ link do armazenamento externo](https://drive.google.com/drive/folders/1trhXGaPElzxl8y1ChhuUXrGIgaG_xsOJ?usp=drive_link))_. Depois de baixar, coloque os seis arquivos em
+do GitHub. Download: _(colocar aqui o link do armazenamento externo)_. Depois de baixar, coloque os seis arquivos em
 `modelos/` e rode o passo 6 ou 7 acima para avaliar sem treinar novamente.
 
 ## Protocolo (resumo)
